@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Warehouse Materials</title>
+
+    <!-- CSS will be added here -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Warehouse Materials Register</h1>
+            <p>Responsive Material List</p>
+        </header>
+
+        <!-- Search Area -->
+        <div class="search-section">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search Material Code, Description or PO Number...">
+
+        </div>
+
+        <!-- Responsive Table -->
+        <div class="table-container">
+
+            <table id="materialTable">
+
+                <thead>
+
+                    <tr>
+
+                        <th>№</th>
+
+                        <th>PO Number</th>
+
+                        <th>Material Code</th>
+
+                        <th>Description</th>
+
+                        <th>Quantity</th>
+
+                        <th>Unit of Measure</th>
+                        
+                        <th>Batch</th>
+                        
+                        <th>Plant</th>
+                        
+                        <th>Storage location</th>
+                        
+                        <th>Bin location</th>
+
+                        <th>Photo</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+
+                        <td>1</td>
+
+                        <td>450000001</td>
+
+                        <td>MAT-001</td>
+
+                        <td>Safety Helmet</td>
+
+                        <td>150</td>
+
+                        <td>PCS</td>
+                         <td>Nomac</td>
+                         
+                        <td>UZA2</td>
+                        
+                        <td>WH02</td>
+                        
+                        <td>WH-R05</td>
+
+                        <td>
+                            <button
+                                class="photo-btn"
+                                data-photo="https://drive.google.com/thumbnail?id=1U8JCm-bLDyRB7bAe5KY3kcLTNPJA6hRX&sz=w1600">
+                                View Photo
+                            </button>
+                        </td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>2</td>
+
+                        <td>450000002</td>
+
+                        <td>MAT-002</td>
+
+                        <td>Safety Shoes</td>
+
+                        <td>75</td>
+
+                        <td>PAIR</td>
+                         
+                        <td>Nomac</td>
+                         
+                        <td>UZA2</td>
+                        
+                        <td>WH02</td>
+                        
+                        <td>WH-R05</td>
+                        
+                        <td>
+                            <button
+                                class="photo-btn"
+                                data-photo="https://drive.google.com/thumbnail?id=YOUR_FILE_ID2&sz=w1200">
+                                View Photo
+                            </button>
+                        </td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>3</td>
+
+                        <td>450000003</td>
+
+                        <td>MAT-003</td>
+
+                        <td>Fire Extinguisher</td>
+
+                        <td>20</td>
+
+                        <td>PCS</td>
+                         <td>Nomac</td>
+                         
+                        <td>UZA2</td>
+                        
+                        <td>WH02</td>
+                        
+                        <td>WH-R05</td>
+
+                        <td>
+                            <button
+                                class="photo-btn"
+                                data-photo="https://drive.google.com/thumbnail?id=YOUR_FILE_ID3&sz=w1200">
+                                View Photo
+                            </button>
+                        </td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+    <!-- Image Popup -->
+
+    <div id="imageModal" class="modal">
+
+        <div class="modal-content">
+
+            <span class="close">&times;</span>
+
+            <img
+                id="popupImage"
+                src=""
+                alt="Material Photo">
+
+        </div>
+
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
